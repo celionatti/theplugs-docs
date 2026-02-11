@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Plugs Framework</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-header">
+        <a href="index.html" class="logo">Plugs<span>.</span></a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">Plugs<span>.</span></a>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Introduction</a></li>
+                <li class="nav-item"><a href="getting-started.html" class="nav-link">Getting Started</a></li>
+                <li class="nav-item"><a href="features.html" class="nav-link active">Features</a></li>
+                <li class="nav-item"><a href="usage.html" class="nav-link">Usage & API</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Powerful Features</h1>
+                <p>Designed for speed, security, and developer happiness.</p>
+            </header>
+
+            <section id="routing">
+                <h2>Expressive Routing</h2>
+                <p>Define your application routes using a simple and clean syntax.</p>
+                <pre><code>Route::get('/', function() {
+    return view('welcome');
+});</code></pre>
+            </section>
+
+            <section id="orm">
+                <h2>Slim ORM</h2>
+                <p>Interact with your database using an intuitive object-oriented approach without the bloat of heavy ORMs.</p>
+                <pre><code>$users = User::all();
+$user = User::find(1);</code></pre>
+            </section>
+
+            <section id="templating">
+                <h2>Powerful Templating</h2>
+                <p>The framework comes with a built-in pre-compilation template engine that is both fast and flexible.</p>
+            </section>
+
+            <section id="middleware">
+                <h2>Middleware Support</h2>
+                <p>Easily filter HTTP requests entering your application with custom middleware.</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

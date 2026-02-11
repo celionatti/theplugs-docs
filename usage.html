@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usage & API - Plugs Framework</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-header">
+        <a href="index.html" class="logo">Plugs<span>.</span></a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">Plugs<span>.</span></a>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Introduction</a></li>
+                <li class="nav-item"><a href="getting-started.html" class="nav-link">Getting Started</a></li>
+                <li class="nav-item"><a href="features.html" class="nav-link">Features</a></li>
+                <li class="nav-item"><a href="usage.html" class="nav-link active">Usage & API</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Usage & API Reference</h1>
+                <p>Detailed examples of how to use Plugs Framework in your projects.</p>
+            </header>
+
+            <section id="controllers">
+                <h2>Controllers</h2>
+                <p>Controllers handle the logic for your routes. Here's a typical controller structure:</p>
+                <pre><code>namespace App\Controllers;
+
+class UserController extends Controller {
+    public function show($id) {
+        $user = User::find($id);
+        return view('profile', ['user' => $user]);
+    }
+}</code></pre>
+            </section>
+
+            <section id="views">
+                <h2>Views</h2>
+                <p>Render your HTML templates with data using the <code>view()</code> helper.</p>
+                <pre><code>return view('welcome', ['name' => 'John Doe']);</code></pre>
+            </section>
+
+            <section id="responses">
+                <h2>JSON Responses</h2>
+                <p>Building an API? Return JSON easily:</p>
+                <pre><code>return response()->json(['status' => 'success']);</code></pre>
+            </section>
+
+            <section id="helpers">
+                <h2>Helper Functions</h2>
+                <ul>
+                    <li><code>config('key')</code> - Get configuration values</li>
+                    <li><code>env('KEY', 'default')</code> - Get environment variables</li>
+                    <li><code>route('name')</code> - Generate route URLs</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

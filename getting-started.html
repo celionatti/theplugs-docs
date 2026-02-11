@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started - Plugs Framework</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-header">
+        <a href="index.html" class="logo">Plugs<span>.</span></a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">Plugs<span>.</span></a>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Introduction</a></li>
+                <li class="nav-item"><a href="getting-started.html" class="nav-link active">Getting Started</a></li>
+                <li class="nav-item"><a href="features.html" class="nav-link">Features</a></li>
+                <li class="nav-item"><a href="usage.html" class="nav-link">Usage & API</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Getting Started</h1>
+                <p>Configure your environment and start building with Plugs in minutes.</p>
+            </header>
+
+            <section id="configuration">
+                <h2>Initial Configuration</h2>
+                <p>After installing dependencies, the first step is to set up your environment variables.</p>
+                <p>Copy the <code>.env.example</code> file to <code>.env</code> and update your database credentials.</p>
+                <pre><code>cp .env.example .env</code></pre>
+            </section>
+
+            <section id="directory-structure">
+                <h2>Directory Structure</h2>
+                <p>Understanding the folder layout of the Plugs framework:</p>
+                <ul>
+                    <li><code>app/</code> - Your application logic (Controllers, Models, Middleware)</li>
+                    <li><code>config/</code> - Configuration files</li>
+                    <li><code>public/</code> - Publicly accessible assets</li>
+                    <li><code>routes/</code> - Route definitions</li>
+                    <li><code>src/</code> - Core framework source code</li>
+                </ul>
+            </section>
+
+            <section id="running">
+                <h2>Running Locally</h2>
+                <p>You can use the built-in PHP server to run your application locally:</p>
+                <pre><code>php -S localhost:8000 -t public</code></pre>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
